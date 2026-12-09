@@ -1,0 +1,23 @@
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Build output
+build/
+*.bin
+*.elf
+*.map
+
+# Data you probably do not want to publish (it contains real GPS positions)
+journey*.csv
+*.log
+
+# Local secrets, if you add any later
+secrets.h
