@@ -27,7 +27,7 @@ To recreate the full SIoT pipeline from scratch:
 - Setup: Flash the firmware in /firmware onto the microcontroller. Ensure the advertised BLE Service and Characteristic UUIDs match those configured in ble_mqtt_relay.
 
 ### 2. Mobile Gateway (ble_mqtt_relay)
-- Repository: https://github.com/YOUR_USERNAME/ble_mqtt_relay
+- Repository: [ble_mqtt_relay](https://github.com/D333lan/ble_mqtt_relay)
 - Role: Connects to the edge node via BLE and forwards telemetry packets to the MQTT broker over Wi-Fi/cellular.
 
 ### 3. MQTT Broker (/broker)
@@ -47,5 +47,5 @@ To recreate the full SIoT pipeline from scratch:
 
 1. Start the MQTT Broker: Launch your local Mosquitto instance (using the config in /broker) or verify credentials for your cloud broker.
 2. Power on the Sensor Node: Flash and power the microcontroller in /firmware; confirm it is advertising over BLE.
-3. Launch the Mobile Relay: Run the [ble_mqtt_relay](https://github.com/YOUR_USERNAME/ble_mqtt_relay) Flutter app on a physical smartphone, connect to the BLE node, and confirm MQTT connection status.
+3. Launch the Mobile Relay: Run the [ble_mqtt_relay](https://github.com/D333lan/ble_mqtt_relay) Flutter app on a physical smartphone, connect to the BLE node, and confirm MQTT connection status.
 4. Verify Data Flow: Run the subscriber/logging script in /backend_analysis (or subscribe via MQTT Explorer) to verify live sensor readings are arriving on siot/sensors/telemetry.
