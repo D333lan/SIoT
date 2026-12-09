@@ -2,7 +2,7 @@
 
 Main repository for the SIoT project, containing the embedded sensor firmware, MQTT broker configuration, data logging/analysis scripts, hardware documentation, and system architecture.
 
-For the mobile Bluetooth-to-MQTT gateway app used to bridge edge devices to the cloud, see the companion repository: [ble_mqtt_relay]((https://github.com/D333lan/ble_mqtt_relay)).
+For the mobile Bluetooth-to-MQTT gateway app used to bridge edge devices to the cloud, see the companion repository: [ble_mqtt_relay](https://github.com/D333lan/ble_mqtt_relay).
 
 ## End-to-End Architecture
 
